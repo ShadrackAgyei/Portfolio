@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>agyei.shadrack.web</title>
+  <meta name="description" content="Personal portfolio of Shaddy, a computer engineering student specializing in embedded systems, IoT, and mobile development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">S.</a>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobile-nav">
+    <ul>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+      <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-content">
+        <p class="hero-greeting reveal" data-delay="0">Hi, I'm</p>
+        <h1 class="hero-name reveal" data-delay="100" data-parallax="0.15">Shadrack</h1>
+        <p class="hero-title reveal" data-delay="200" data-parallax="0.08">
+          Computer Engineering Student
+        </p>
+        <p class="hero-subtitle reveal" data-delay="300">
+          I build things across the full hardware-to-software stack —<br class="hide-mobile"/>
+          from circuits and microcontrollers to mobile apps.
+        </p>
+        <div class="hero-cta reveal" data-delay="400">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         ABOUT
+    ═══════════════════════════════════════════════ -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="section-label reveal">About Me</span>
+            <h2 class="section-heading reveal">Engineering at every layer.</h2>
+            <p class="reveal">
+              I'm a computer engineering student passionate about bridging the gap
+              between hardware and software. Whether it's programming a microcontroller,
+              designing a circuit, or shipping a mobile app — I care about systems that work.
+            </p>
+            <p class="reveal">
+              My work spans embedded systems with Arduino, blockchain-based web apps, OS-level
+              simulations in Java, gamified learning platforms, and mobile app development.
+            </p>
+            <p class="reveal">
+              I'm always building something — and always curious about how things work at the
+              lowest level.
+            </p>
+            <div class="about-tags reveal">
+              <span class="tag">Embedded Systems</span>
+              <span class="tag">IoT</span>
+              <span class="tag">Mobile Dev</span>
+              <span class="tag">Circuits</span>
+              <span class="tag">OOP</span>
+            </div>
+          </div>
+          <div class="about-visual reveal">
+            <div class="about-photo-wrap">
+              <!-- Replace with your actual photo -->
+              <div class="about-photo-placeholder">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="circuit-art" aria-hidden="true">
+                  <!-- Circuit board decorative SVG -->
+                  <rect x="20" y="20" width="160" height="160" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+                  <circle cx="100" cy="85" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="100" cy="85" r="12" fill="currentColor" opacity="0.15"/>
+                  <!-- traces -->
+                  <line x1="100" y1="20" x2="100" y2="57" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+                  <line x1="100" y1="113" x2="100" y2="145" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+                  <line x1="20" y1="85" x2="72" y2="85" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+                  <line x1="128" y1="85" x2="180" y2="85" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+                  <!-- pads -->
+                  <rect x="93" y="13" width="14" height="8" rx="2" fill="currentColor" opacity="0.5"/>
+                  <rect x="93" y="179" width="14" height="8" rx="2" fill="currentColor" opacity="0.5"/>
+                  <rect x="13" y="79" width="8" height="14" rx="2" fill="currentColor" opacity="0.5"/>
+                  <rect x="179" y="79" width="8" height="14" rx="2" fill="currentColor" opacity="0.5"/>
+                  <!-- corner decorations -->
+                  <rect x="28" y="28" width="20" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                  <rect x="152" y="28" width="20" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                  <rect x="28" y="152" width="20" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                  <rect x="152" y="152" width="20" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                  <!-- label -->
+                  <text x="100" y="155" text-anchor="middle" font-family="monospace" font-size="9" fill="currentColor" opacity="0.5">CE STUDENT</text>
+                </svg>
+              </div>
+            </div>
+            <div class="about-stat-grid">
+              <div class="about-stat">
+                <span class="stat-number">6+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-number">3+</span>
+                <span class="stat-label">Years studying</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Tech stack items</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         PROJECTS
+    ═══════════════════════════════════════════════ -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <span class="section-label reveal">Projects</span>
+        <h2 class="section-heading reveal">Things I've built.</h2>
+
+        <!-- Filter Tabs -->
+        <div class="project-filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="embedded">Embedded</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="systems">Systems</button>
+        </div>
+
+        <!-- Bento Grid -->
+        <div class="bento-grid">
+
+          <a href="https://github.com/ShadrackAgyei/Presentation-TImer" target="_blank" rel="noopener"
+             class="bento-card bento-col-5 reveal" data-num="01" data-category="embedded"
+             style="--card-img: url('assets/images/bt-timer.jpg')">
+            <div class="bento-top">
+              <span class="bento-cat">Embedded</span>
+            </div>
+            <div class="bento-bottom">
+              <h3 class="bento-title">Bluetooth Presentation Timer</h3>
+              <div class="bento-chips">
+                <span class="stack-chip">Arduino Nano</span>
+                <span class="stack-chip">C++</span>
+                <span class="stack-chip">HC-05</span>
+                <span class="stack-chip">LCD</span>
+              </div>
+              <span class="bento-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                View on GitHub
+              </span>
+            </div>
+          </a>
+
+          <a href="https://github.com/ShadrackAgyei/StrideSense" target="_blank" rel="noopener"
+             class="bento-card bento-col-4 reveal" data-num="02" data-category="mobile"
+             style="--card-img: url('assets/images/stridesense.jpg')">
+            <div class="bento-top">
+              <span class="bento-cat">Mobile</span>
+            </div>
+            <div class="bento-bottom">
+              <h3 class="bento-title">StrideSense</h3>
+              <div class="bento-chips">
+                <span class="stack-chip">Mobile</span>
+                <span class="stack-chip">Fitness</span>
+                <span class="stack-chip">Campus App</span>
+              </div>
+              <span class="bento-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </span>
+            </div>
+          </a>
+
+          <a href="https://github.com/ShadrackAgyei/Vote-B" target="_blank" rel="noopener"
+             class="bento-card bento-col-3 reveal" data-num="03" data-category="web"
+             style="--card-img: url('assets/images/vote-b.jpg')">
+            <div class="bento-top">
+              <span class="bento-cat">Web</span>
+            </div>
+            <div class="bento-bottom">
+              <h3 class="bento-title">Vote-B</h3>
+              <div class="bento-chips">
+                <span class="stack-chip">Next.js 14</span>
+                <span class="stack-chip">Blockchain</span>
+              </div>
+              <span class="bento-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </span>
+            </div>
+          </a>
+
+          <a href="https://github.com/ShadrackAgyei/Cybersecurity-Awareness-Training" target="_blank" rel="noopener"
+             class="bento-card bento-col-3 reveal" data-num="04" data-category="web"
+             style="--card-img: url('assets/images/cyber-training.jpg')">
+            <div class="bento-top">
+              <span class="bento-cat">Web</span>
+            </div>
+            <div class="bento-bottom">
+              <h3 class="bento-title">Cybersecurity Training</h3>
+              <div class="bento-chips">
+                <span class="stack-chip">React 18</span>
+                <span class="stack-chip">Gamified</span>
+              </div>
+              <span class="bento-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </span>
+            </div>
+          </a>
+
+          <a href="https://github.com/ShadrackAgyei/Schedule-Maker" target="_blank" rel="noopener"
+             class="bento-card bento-col-5 reveal" data-num="05" data-category="web"
+             style="--card-img: url('assets/images/schedule-maker.jpg')">
+            <div class="bento-top">
+              <span class="bento-cat">Web</span>
+            </div>
+            <div class="bento-bottom">
+              <h3 class="bento-title">Schedule Maker</h3>
+              <div class="bento-chips">
+                <span class="stack-chip">React + TypeScript</span>
+                <span class="stack-chip">Node.js</span>
+                <span class="stack-chip">PostgreSQL</span>
+                <span class="stack-chip">Tesseract.js</span>
+              </div>
+              <span class="bento-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                View on GitHub
+              </span>
+            </div>
+          </a>
+
+          <a href="https://github.com/ShadrackAgyei/Batch-Memory-Allocation-Simulator" target="_blank" rel="noopener"
+             class="bento-card bento-col-4 reveal" data-num="06" data-category="systems"
+             style="--card-img: url('assets/images/batch-memory.jpg')">
+            <div class="bento-top">
+              <span class="bento-cat">Systems</span>
+            </div>
+            <div class="bento-bottom">
+              <h3 class="bento-title">Batch Memory Simulator</h3>
+              <div class="bento-chips">
+                <span class="stack-chip">Java</span>
+                <span class="stack-chip">OOP</span>
+                <span class="stack-chip">OS Concepts</span>
+              </div>
+              <span class="bento-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         SKILLS
+    ═══════════════════════════════════════════════ -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <span class="section-label reveal">Skills</span>
+        <h2 class="section-heading reveal">Tools of the trade.</h2>
+        <div class="skills-grid">
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon">{ }</span> Languages
+            </h3>
+            <div class="skill-pills">
+              <span class="skill-pill">C</span>
+              <span class="skill-pill">C++</span>
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Dart</span>
+              <span class="skill-pill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon">⚡</span> Embedded
+            </h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Arduino</span>
+              <span class="skill-pill">ESP32</span>
+              <span class="skill-pill">AVR</span>
+              <span class="skill-pill">I2C / SPI / UART</span>
+              <span class="skill-pill">GPIO</span>
+              <span class="skill-pill">PWM</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon">◎</span> IoT & Networking
+            </h3>
+            <div class="skill-pills">
+              <span class="skill-pill">MQTT</span>
+              <span class="skill-pill">REST APIs</span>
+              <span class="skill-pill">Wi-Fi</span>
+              <span class="skill-pill">Bluetooth</span>
+              <span class="skill-pill">Mosquitto</span>
+              <span class="skill-pill">TCP/IP</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon">◻</span> Mobile & Software
+            </h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Flutter</span>
+              <span class="skill-pill">Android Studio</span>
+              <span class="skill-pill">OOP</span>
+              <span class="skill-pill">Design Patterns</span>
+              <span class="skill-pill">Data Structures</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon">△</span> Hardware & Tools
+            </h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Circuit Design</span>
+              <span class="skill-pill">KiCad</span>
+              <span class="skill-pill">Oscilloscope</span>
+              <span class="skill-pill">Multimeter</span>
+              <span class="skill-pill">Soldering</span>
+              <span class="skill-pill">Breadboarding</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon">◈</span> Dev Tools
+            </h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">Linux</span>
+              <span class="skill-pill">Arduino IDE</span>
+              <span class="skill-pill">PlatformIO</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         CONTACT
+    ═══════════════════════════════════════════════ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <span class="section-label reveal">Contact</span>
+          <h2 class="section-heading reveal">Let's connect.</h2>
+          <p class="contact-desc reveal">
+            Whether it's a project collaboration, internship opportunity,
+            or just a chat about embedded systems — my inbox is open.
+          </p>
+          <a href="mailto:shadracknti2016@gmail.com" class="btn btn-primary reveal">Say Hello</a>
+          <div class="social-links reveal">
+            <!-- GitHub -->
+            <a href="https://github.com/ShadrackAgyei" class="social-link" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/shadracknti" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <!-- Email -->
+            <a href="mailto:shadracknti2016@gmail.com" class="social-link" aria-label="Email">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; built by <strong>Shadrack</strong> &mdash; 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
